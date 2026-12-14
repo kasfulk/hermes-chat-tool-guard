@@ -1,0 +1,8 @@
+name: chat-tool-guard
+version: 1.1.0
+description: "Batasi chat per JID: di grup tertentu hanya balas pengirim yang diizinkan (sisanya drop sebelum auth), dan blok semua eksekusi tool untuk pengirim yang tidak diizinkan."
+author: Kasjful
+kind: standalone
+provides_hooks:
+  - pre_tool_call
+  - pre_gateway_dispatch
